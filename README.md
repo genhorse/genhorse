@@ -24,7 +24,7 @@ Open for direct contracts, custom Odoo modules and microservices (Go / Python / 
 * **`logisticsd`:** Multi-vehicle routing engine with OSRM geometry, LIFO loading rules, and vehicle capacity checks.
 * **`dbanalyticsd`:** Offline NL-to-SQL analytics service for querying business databases in plain language.
 
-The codebase is tested and frozen (Windows E2E verified). Available for full codebase acquisition or white-label licensing. The public CLI demos in the table below are open extracts from this architecture.
+The codebase is frozen and verified on live Windows, macOS, and Linux desktop setups, with prebuilt binaries published in the release for all three platforms. It ships with offline RSA-PSS cryptographic licensing (`license.bin`) for subscription-based or white-label commercial deployments. Available for full codebase acquisition or licensing — the public CLI demos in the table below are open extracts from this architecture.
 
 ---
 
