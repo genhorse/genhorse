@@ -1,25 +1,30 @@
+English | [Українська](./README.ua.md)
+
 # Gennadiy Konev — Backend, Odoo Logistics & Local AI Engineer
 
-Former Senior Application Developer at Oracle (backend development since 1998). I build Go services, PostgreSQL and Odoo integrations, and offline LLM tools that run on regular hardware without cloud API costs.
+Former Senior Application Developer at Oracle (building backend systems since 1998). I design Go services, PostgreSQL/Odoo integrations, and offline LLM tools that run on regular hardware without cloud API bills.
 
-Open for direct contracts, custom Odoo/logistics microservices, and local AI PoCs · Remote worldwide
+Open for direct contracts, custom Odoo modules and microservices (Go / Python / C++), and acquisition/licensing inquiries · Remote worldwide
 
 ---
 
 ## What I Build
 
-* **Odoo & Logistics Microservices (Go + PostgreSQL):** External routing, multi-vehicle bin packing by weight and volume, OSRM road geometry, and printable A4 LIFO load sheets. Works alongside Odoo without bloating the ERP core.
-* **Offline Local AI & NL-to-SQL:** Pure Go CLI tools and pipelines powered by `llama.cpp` and small Gemma/Qwen models. Runs on modest or legacy GPUs (e.g., 4 GB VRAM) or CPU-only servers.
-* **Backend & Embedded Systems:** Java 21 / Helidon, Go (`CGO_ENABLED=0`), C++, PostgreSQL, and Docker—from fast catalog search APIs to low-memory ARM IoT boards.
+* **Odoo Custom Modules & External Microservices (Go / Python / C++):** Multi-vehicle routing, bin packing by weight and volume, OSRM road geometry, and printable A4 LIFO load sheets. Heavy math stays outside the ERP core so Odoo stays responsive.
+* **Offline Local AI & NL-to-SQL:** Pure Go CLI tools and pipelines powered by `llama.cpp` and small Gemma/Qwen models. Runs on modest or legacy GPUs (e.g., 4 GB VRAM) or CPU-only machines.
+* **High-Performance Backend & Embedded Systems:** Java 21 / Helidon, Go (`CGO_ENABLED=0`), C++, PostgreSQL, and Docker—from sub-second catalog search APIs to low-memory ARM IoT boards.
 
 ---
 
-## Featured Demo: `lb_logistics` (Odoo + Go)
+## Commercial Product: LockBox Analytics (For Sale / Licensing)
 
-* **Problem:** Standard Odoo has Fleet and Inventory (`stock_picking`), but no built-in multi-vehicle routing, road-distance calculation, or LIFO cargo layout.
-* **Approach:** A standalone Go service that reads live coordinates from Odoo PostgreSQL, loads vehicle limits from an external `fleet_specs.json`, runs first-fit bin packing, and fetches road geometry from OSRM.
-* **Output:** Interactive Leaflet map with directional arrows and a printable A4 LIFO Load Sheet for warehouse staff.
-* **Deployment:** Runs via Docker Compose next to Odoo in 5 minutes. No core Odoo modules modified.
+**LockBox Analytics** (v2.5.1) is a ready-to-deploy offline B2B software suite written in Pure Go (`CGO_ENABLED=0`) with `llama.cpp`:
+
+* **`doc-scanner`:** Local Vision-OCR module (`Qwen3-VL-2B`) for extracting structured data from documents without sending files to external clouds.
+* **`logisticsd`:** Multi-vehicle routing engine with OSRM geometry, LIFO loading rules, and vehicle capacity checks.
+* **`dbanalyticsd`:** Offline NL-to-SQL analytics service for querying business databases in plain language.
+
+The codebase is tested and frozen (Windows E2E verified). Available for full codebase acquisition or white-label licensing. The public CLI demos in the table below are open extracts from this architecture.
 
 ---
 
@@ -27,6 +32,7 @@ Open for direct contracts, custom Odoo/logistics microservices, and local AI PoC
 
 | Project | Domain | Stack | What It Does |
 | :--- | :--- | :--- | :--- |
+| `lb_logistics` | Odoo / Logistics | Go · PostgreSQL · OSRM · Docker · Leaflet | Multi-vehicle first-fit routing for Odoo `stock_picking`, interactive map with directional arrows, and printable A4 LIFO load sheet. |
 | [`lockbox-nl2sql-cli-demo`](https://github.com/genhorse/lockbox-nl2sql-cli-demo) | Local AI / SQL | Pure Go (`CGO_ENABLED=0`) · `llama.cpp` · Gemma 4 · SQLite / PostgreSQL | Offline NL-to-SQL CLI with JSON schema hints for SQLite, PostgreSQL, MySQL, and Oracle. |
 | [`lockbox-ocr-cli-demo`](https://github.com/genhorse/lockbox-ocr-cli-demo) | Vision OCR | Pure Go · `llama.cpp` · Qwen3-VL-2B | Offline Vision-OCR proof of concept—part of the LockBox Analytics architecture. |
 | [`api-partscatalog-demo`](https://github.com/genhorse/api-partscatalog-demo) | Backend API | Java 21 · Helidon 4 · PostgreSQL 17 | Parts Catalog API with sub-second Triad search on 100k+ records and i18n support. |
@@ -38,11 +44,15 @@ Open for direct contracts, custom Odoo/logistics microservices, and local AI PoC
 
 ## Core Stack
 
-`Go` · `PostgreSQL` · `Odoo Integration` · `Docker` · `llama.cpp` · `Gemma / Qwen` · `Java 21 / Helidon` · `C++` · `Python` · `Linux`
+`Go` · `Python` · `C++` · `PostgreSQL` · `Odoo Integration` · `Docker` · `llama.cpp` · `Gemma / Qwen` · `Java 21 / Helidon` · `Linux`
 
 ---
 
 ## Let's Work Together
 
-Need a custom routing/logistics service for Odoo, a local LLM/NL-to-SQL setup, or a practical backend prototype?
-Send a short description of your task and constraints (via LinkedIn or your preferred email) — I'll reply with a clear technical take and realistic estimate.
+Need a custom routing/logistics service for Odoo, a local LLM/OCR pipeline, or want to discuss licensing or acquiring **LockBox Analytics**?
+
+* **LinkedIn:** [linkedin.com/in/gennadiy-konev](https://www.linkedin.com/in/gennadiy-konev/)
+* **Articles (Medium):** [medium.com/@gennadiy.konev](https://medium.com/@gennadiy.konev)
+
+Send a short description of your task and constraints — I reply with a practical technical take and a realistic estimate.
