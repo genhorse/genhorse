@@ -52,6 +52,7 @@
 
 Потрібен кастомний сервіс маршрутизації/логістики для Odoo, локальний LLM/OCR пайплайн або обговорення ліцензування чи купівлі **LockBox Analytics**?
 
+* **Email:** [gennadiy.konev@gmail.com](mailto:gennadiy.konev@gmail.com)
 * **LinkedIn:** [linkedin.com/in/gennadiy-konev](https://www.linkedin.com/in/gennadiy-konev/)
 * **Статті (Medium):** [medium.com/@gennadiy.konev](https://medium.com/@gennadiy.konev)
 

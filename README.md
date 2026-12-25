@@ -52,6 +52,7 @@ The codebase is frozen and verified on live Windows, macOS, and Linux desktop se
 
 Need a custom routing/logistics service for Odoo, a local LLM/OCR pipeline, or want to discuss licensing or acquiring **LockBox Analytics**?
 
+* **Email:** [gennadiy.konev@gmail.com](mailto:gennadiy.konev@gmail.com)
 * **LinkedIn:** [linkedin.com/in/gennadiy-konev](https://www.linkedin.com/in/gennadiy-konev/)
 * **Articles (Medium):** [medium.com/@gennadiy.konev](https://medium.com/@gennadiy.konev)
 
