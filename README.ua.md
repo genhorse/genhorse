@@ -32,7 +32,7 @@
 
 | Проєкт | Напрям | Стек | Що робить |
 | :--- | :--- | :--- | :--- |
-| `lb_logistics` | Odoo / Логістика | Go · PostgreSQL · OSRM · Docker · Leaflet | Розподіл замовлень Odoo `stock_picking` по машинах, інтерактивна карта зі стрілками напрямку та друкований A4 LIFO-лист завантаження. |
+| [`lockbox-odoo-logistics-demo`](https://github.com/genhorse/lockbox-odoo-logistics-demo) | Odoo / Логістика | Go · PostgreSQL · OSRM · Docker · Leaflet | Розподіл замовлень Odoo `stock_picking` по машинах, інтерактивна карта зі стрілками напрямку та друкований A4 LIFO-лист завантаження. |
 | [`lockbox-nl2sql-cli-demo`](https://github.com/genhorse/lockbox-nl2sql-cli-demo) | Local AI / SQL | Pure Go (`CGO_ENABLED=0`) · `llama.cpp` · Gemma 4 · SQLite / PostgreSQL | Офлайн NL-to-SQL CLI з JSON-підказками схеми для SQLite, PostgreSQL, MySQL та Oracle. |
 | [`lockbox-ocr-cli-demo`](https://github.com/genhorse/lockbox-ocr-cli-demo) | Vision OCR | Pure Go · `llama.cpp` · Qwen3-VL-2B | Офлайн Vision-OCR proof of concept — частина архітектури LockBox Analytics. |
 | [`api-partscatalog-demo`](https://github.com/genhorse/api-partscatalog-demo) | Backend API | Java 21 · Helidon 4 · PostgreSQL 17 | API каталогу запчастин із субсекундним тріадним пошуком на 100k+ записів і підтримкою i18n. |

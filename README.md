@@ -32,7 +32,7 @@ The codebase is frozen and verified on live Windows, macOS, and Linux desktop se
 
 | Project | Domain | Stack | What It Does |
 | :--- | :--- | :--- | :--- |
-| `lb_logistics` | Odoo / Logistics | Go · PostgreSQL · OSRM · Docker · Leaflet | Multi-vehicle first-fit routing for Odoo `stock_picking`, interactive map with directional arrows, and printable A4 LIFO load sheet. |
+| [`lockbox-odoo-logistics-demo`](https://github.com/genhorse/lockbox-odoo-logistics-demo) | Odoo / Logistics | Go · PostgreSQL · OSRM · Docker · Leaflet | Multi-vehicle first-fit routing for Odoo `stock_picking`, interactive map with directional arrows, and printable A4 LIFO load sheet. |
 | [`lockbox-nl2sql-cli-demo`](https://github.com/genhorse/lockbox-nl2sql-cli-demo) | Local AI / SQL | Pure Go (`CGO_ENABLED=0`) · `llama.cpp` · Gemma 4 · SQLite / PostgreSQL | Offline NL-to-SQL CLI with JSON schema hints for SQLite, PostgreSQL, MySQL, and Oracle. |
 | [`lockbox-ocr-cli-demo`](https://github.com/genhorse/lockbox-ocr-cli-demo) | Vision OCR | Pure Go · `llama.cpp` · Qwen3-VL-2B | Offline Vision-OCR proof of concept—part of the LockBox Analytics architecture. |
 | [`api-partscatalog-demo`](https://github.com/genhorse/api-partscatalog-demo) | Backend API | Java 21 · Helidon 4 · PostgreSQL 17 | Parts Catalog API with sub-second Triad search on 100k+ records and i18n support. |
